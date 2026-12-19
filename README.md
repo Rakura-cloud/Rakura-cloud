@@ -1,29 +1,24 @@
-<h1 align="left">Hola hey 👋 What's up?</h1>
+# Hola hey 👋 What's up?
 
-###
+My name is Radoslav and I'm a Full-stack & Mobile Developer from Bratislava, Slovakia 🇸🇰
 
-<p align="left">My name is Radoslav and I'm a Mobile Developer, from Slovakia 🇸🇰</p>
+## About me
 
-###
+- 🧑🏼‍💻 Programing since 2013
+- ⚙️ Interested in hardware, ESP32s, 3D printing and my homelab
+- 🏠 Home Assistant nerd
+- 🤖 Lately playing with AI agents, MCP and time-series forecasting
+- 🦀 Currently learning Rust
+- 👀 Always looking for the next fun thing to build
+- 💪 Special Skill: Ability sleep after coffee
+- 🐕🐢 Proud dad of a golden retriever and a turtle
 
-<h2 align="left">About me</h2>
+## What I'm hacking on
 
-###
+- 🚋 [ha_idsbk_mhd](https://github.com/Rakura-cloud/ha_idsbk_mhd) shows live Bratislava public transport departures in Home Assistant
+- 🎛️ [side-control](https://github.com/Rakura-cloud/side-control) is Universal Control for Linux: your laptop's keyboard and touchpad on your iPhone and iPad
+- 🦀 [shadcn-ui-rs](https://github.com/Rakura-cloud/shadcn-ui-rs) brings shadcn/ui components to the Rune UI framework
 
-<p align="left">🧑🏼‍💻 Programing since 2013 <br>⚙️ Interested in hardware<br>📚 I'm currently learning React Native<br>💪 Special Skill: Ability sleep after coffee<br>🐢 Turtle father</p>
+## I code with
 
-###
-
-<h2 align="left">I code with</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" width="52" alt="flutter logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" width="52" alt="dart logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" width="52" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" width="52" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" height="40" width="52" alt="tailwindcss logo"  />
-</div>
-
-
+![TypeScript, React, Java, Spring, Dart, Flutter, Python, Rust, Docker](https://skillicons.dev/icons?i=ts,react,java,spring,dart,flutter,py,rust,docker)
